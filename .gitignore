@@ -1,0 +1,4 @@
+*.log
+reports/*.txt
+.env
+*.pem
